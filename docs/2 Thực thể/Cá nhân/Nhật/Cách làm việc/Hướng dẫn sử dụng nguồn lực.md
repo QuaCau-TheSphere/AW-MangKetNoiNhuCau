@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-08-18T00:55
-updated: 2026-10-23T20:41
+updated: 2026-11-30T12:20
 title: Hướng dẫn sử dụng nguồn lực của Lý Minh Nhật
 ---
 ## Giới thiệu
@@ -82,6 +82,7 @@ Nhật  thấy mình không vấn đề gì trong việc làm những thứ th�
 2. Với những thiệt hại Nhật biết là tệ nhưng vẫn làm, Nhật chịu trách nhiệm hoàn toàn 
 3. Với những thiệt hại không do Nhật cố ý, nhưng cũng thấy là tệ, thì xem như là thiệt hại chung. Và như vậy thì việc khắc phục hậu quả cũng là việc chung
 4. Với những thiệt hại Nhật không thấy là tệ với bất kỳ ai, Nhật không thấy có lý do gì phải chịu trách nhiệm 
+Nói chung là đa phần theo hướng gặp chuyện rồi mới lo, chứ không theo hướng phòng ngừa
 
 ## Việc phổ biến hướng dẫn này
 1. Một mặt, Nhật muốn ai cũng đọc trước hướng dẫn này để đỡ mất thời gian của nhau. Mặt khác, Nhật không muốn văn bản này được xem như là ranh giới, nội quy. Nếu nó không hợp lý, nó cần bị thách thức bởi Nhật. Nếu nó hợp lý, nó tất yếu phải được tiếp nhận như là lẽ thường tình. Thứ Nhật làm chỉ là văn bản hóa lẽ thường tình đó. Nên nó giống như là nội quy trong công viên: không ai cần phải đọc nó nhưng cũng chẳng làm sai.Thứ Nhật muốn là phá bỏ các ranh giới này
