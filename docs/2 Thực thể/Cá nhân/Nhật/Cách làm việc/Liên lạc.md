@@ -8,3 +8,4 @@ updated: 2026-11-17T14:38
 - lyminhnhat911@gmail.com: liên lạc trong lớp
 
 ## Facebook
+Discord

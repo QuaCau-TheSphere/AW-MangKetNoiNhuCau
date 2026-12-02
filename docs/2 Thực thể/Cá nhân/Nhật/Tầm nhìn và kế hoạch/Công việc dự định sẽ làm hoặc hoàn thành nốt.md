@@ -23,9 +23,12 @@ Viết:
 Xây dựng:
 - [Thành lập được những nhóm thảo luận về những chủ đề khác nhau](../../../../1%20Nhu%20c%E1%BA%A7u/Chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20%C4%91%C3%A1p%20%E1%BB%A9ng/Nhu%20c%E1%BA%A7u%20d%E1%BB%B1%20%C3%A1n/Th%C3%A0nh%20l%E1%BA%ADp%20%C4%91%C6%B0%E1%BB%A3c%20nh%E1%BB%AFng%20nh%C3%B3m%20th%E1%BA%A3o%20lu%E1%BA%ADn%20v%E1%BB%81%20nh%E1%BB%AFng%20ch%E1%BB%A7%20%C4%91%E1%BB%81%20kh%C3%A1c%20nhau.md)
 - [Mạng kết nối nhu cầu, nguồn lực](../../../../1%20Nhu%20c%E1%BA%A7u/Chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20%C4%91%C3%A1p%20%E1%BB%A9ng/Nhu%20c%E1%BA%A7u%20s%E1%BB%A9%20m%E1%BA%A1ng/X%C3%A2y%20d%E1%BB%B1ng%20m%E1%BA%A1ng%20k%E1%BA%BFt%20n%E1%BB%91i%20nhu%20c%E1%BA%A7u%20-%20ngu%E1%BB%93n%20l%E1%BB%B1c.md). Hệ thống giúp đóng góp thông qua sự không tập trung (decentralized and unattended)
+- Mạng lưới kho tri thức phân tán
+- [Những người quanh mình gắn kết với nhau nhiều hơn](../../../../1%20Nhu%20c%E1%BA%A7u/Chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20%C4%91%C3%A1p%20%E1%BB%A9ng/Nhu%20c%E1%BA%A7u%20c%C3%A1%20nh%C3%A2n/X%C3%A3%20h%E1%BB%99i/Nhu%20c%E1%BA%A7u%20t%C3%ACnh%20c%E1%BA%A3m/Quan%20t%C3%A2m%20%C4%91%E1%BA%BFn%20%C4%91%E1%BB%9Di%20s%E1%BB%91ng%20c%E1%BB%A7a%20nhau/Nh%E1%BB%AFng%20ng%C6%B0%E1%BB%9Di%20quanh%20m%C3%ACnh%20g%E1%BA%AFn%20k%E1%BA%BFt%20v%E1%BB%9Bi%20nhau%20nhi%E1%BB%81u%20h%C6%A1n.md)
 - [Đánh giá được độ tác động của những dự án mình đang làm](../../../../1%20Nhu%20c%E1%BA%A7u/Chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20%C4%91%C3%A1p%20%E1%BB%A9ng/Nhu%20c%E1%BA%A7u%20d%E1%BB%B1%20%C3%A1n/Nhu%20c%E1%BA%A7u%20v%E1%BB%81%20h%C3%A0nh%20vi%20ng%C6%B0%E1%BB%9Di%20d%C3%B9ng/%C4%90%C3%A1nh%20gi%C3%A1%20%C4%91%C6%B0%E1%BB%A3c%20%C4%91%E1%BB%99%20t%C3%A1c%20%C4%91%E1%BB%99ng%20c%E1%BB%A7a%20nh%E1%BB%AFng%20d%E1%BB%B1%20%C3%A1n%20m%C3%ACnh%20%C4%91ang%20l%C3%A0m.md). [Hiểu được vì sao không ai tương tác](../../../../1%20Nhu%20c%E1%BA%A7u/Chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20%C4%91%C3%A1p%20%E1%BB%A9ng/Nhu%20c%E1%BA%A7u%20d%E1%BB%B1%20%C3%A1n/Nhu%20c%E1%BA%A7u%20v%E1%BB%81%20h%C3%A0nh%20vi%20ng%C6%B0%E1%BB%9Di%20d%C3%B9ng/Hi%E1%BB%83u%20%C4%91%C6%B0%E1%BB%A3c%20v%C3%AC%20sao%20kh%C3%B4ng%20ai%20t%C6%B0%C6%A1ng%20t%C3%A1c.md)
 	- Khảo sát những người đã từng tương tác, nhận lợi ích
 - [8 Kế hoạch](../../../../8%20K%E1%BA%BF%20ho%E1%BA%A1ch/index.md)
+
 ## B. Sống trong thế giới tư bản 
 Tìm hiểu: 
 - Nợ, David Graeber 
@@ -77,6 +80,7 @@ Viết:
 - Sự đối xứng trượt trong việc tạo nghĩa, quan niệm và giao tiếp
 - Cách giới thiệu ý hệ của mình một cách an toàn
 - Công nghệ đối thoại
+- Tự nhiên và hồn nhiên: triết học, khoa học và diễn ngôn
 
 Xây dựng:
 - Thúc đầy dịch chuyển sang các mạng xã hội tốt hơn

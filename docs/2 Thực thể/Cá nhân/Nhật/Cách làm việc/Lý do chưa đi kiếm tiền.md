@@ -1,14 +1,14 @@
 ---
 share: true
 created: 2026-09-14T12:21
-updated: 2026-11-22T20:59
+updated: 2026-11-29T19:48
 ---
 Việc nuôi sống Nhật không khó. Nhật chỉ cần được ăn đủ, có một nơi ở yên tĩnh và đủ điện, nước, internet để làm việc, và đã có những thứ đó. Những chi phí khác thì vẫn đang dựa vào mẹ. 
 
 Việc đi kiếm tiền là để lấy ngắn nuôi dài. Trong lúc còn có thể không phải quá lo về ngắn thì nên tập trung vào những thứ dài hạn, để đến khi không còn phụ thuộc được thì cái dài đã chạy được đề mình không cần phải lo tới cái ngắn làm gì. Không phải đi kiếm tiền là một lợi thế, không nên phí phạm lợi thế đó.
 
 ## FAQ
-### Cứ làm không vậy mãi à?
+### Cứ làm không cho người khác vậy mãi à?
 Chắc vậy.
 
 ### Làm cái gì muốn bền vững thì cũng phải ra tiền
@@ -38,12 +38,16 @@ Khi không muốn minh bạch thì mới mua bán
 
 Giữa đoàn kết nội bộ và minh bạch
 
+Nhiều người đã thể hiện sự thèm muốn khi không phải đi làm. Thay vì tự chặt chân mình thì hãy tận dụng lợi thế đó.
+
 ### Nếu làm việc có tiền thì sẽ làm cái gì?
 Như mọi công việc khác thôi. Xem [Các công việc nhận làm](../Ngu%E1%BB%93n%20l%E1%BB%B1c/C%C3%A1c%20c%C3%B4ng%20vi%E1%BB%87c%20nh%E1%BA%ADn%20l%C3%A0m.md), [Tiêu chí nhận công việc](./Ti%C3%AAu%20ch%C3%AD%20nh%E1%BA%ADn%20c%C3%B4ng%20vi%E1%BB%87c.md)
 Muốn tập trung vào nghiên cứu, và muốn được tự chủ chuyện nghiên cứu
-[Lý do làm nghiên cứu](./L%C3%BD%20do%20l%C3%A0m%20nghi%C3%AAn%20c%E1%BB%A9u.md)
-
-
+[Lý do làm nghiên cứu](./L%C3%BD%20do%20l%C3%A0m%20nghi%C3%AAn%20c%E1%BB%A9u.md). Nên là tốt nhất là kiếm nguồn tài trợ nghiên cứu
+- Lật các giả định
+- Kết nối, xây dựng hệ thống thông tin
+- viện Kinh tế, dnvvn
+- 
 ## QC cần những loại tiền nào
 Với những công việc, dự án, chương trình đòi hỏi những điều kiện không dễ để có thể đáp ứng được hết mà không có tiền mà lại rất muốn làm được ngay, tiền sẽ được cấp từ các quỹ, nên chỉ cần nói là QC bắt buộc cần tiền cho các quỹ, không cần liệt kê cụ thể dự án nào cần tiền. 
 
