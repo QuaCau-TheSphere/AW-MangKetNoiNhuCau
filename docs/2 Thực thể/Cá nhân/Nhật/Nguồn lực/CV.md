@@ -30,7 +30,7 @@ Nhân viên kinh doanh GM Mall: active, 2/2025, 6/2025
 
 #### Khác
 - **Ngôn ngữ:** Python, AutoHotKey, PowerShell, sed/grep/awk, bash
-- **Quản lý kiến thức:** Graphviz, Obsidian Dataview, Obsidian Breadcrumbs, Neo4j, Cypher, vis.js, Fibery
+- **Quản lý kiến thức:** Graphviz, Obsidian Dataview, Neo4j, Cypher, vis.js, Fibery
 - **Android:** Tasker
 - **DevOp:** Docker, GitHub Actions, Fly, Google Cloud
 - **IDE:** VS Code
@@ -96,7 +96,7 @@ Danh mục được lấy từ [Outline of academic disciplines - Wikipedia](htt
 - **Nghệ thuật:** truyện tranh, thời trang
 - **Triết học:** Phật học, Đạo học, Deleuze và Guattari, mỹ học, hậu hiện đại, bản thể học hướng vật thể, nhận thức luận, đạo đức, toán học, công nghệ
 - **Ngôn ngữ và văn học:** văn học, dịch thuật, tu từ và bố cục, thông diễn học
-- **Lịch sử:** lịch sử chủ nghĩa cộng sản
+- **Lịch sử:** lịch sử Việt Nam, thế giới tk20
 - **Luật:** triết học luật, đại cương nhà nước, hình sự, dân sự
 
 ### Khoa học xã hội
