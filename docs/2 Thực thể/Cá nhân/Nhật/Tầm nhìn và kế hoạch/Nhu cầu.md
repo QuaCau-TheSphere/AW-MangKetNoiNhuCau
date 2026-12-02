@@ -1,12 +1,12 @@
 ---
 created: 2022-10-07T01:57
-updated: 2026-11-29T19:46
+updated: 2026-12-02T13:13
 share: true
 title: Nhu cầu của Nhật
 description: Gần như tất cả hành động của Nhật đều có thể quy về việc giúp mình và mọi người (1) thoát khỏi căng thẳng và (2) trò chuyện vui vẻ và sâu sắc với những người xung quanh.
 ---
 ## Tóm tắt
-Nhật tự định vị bản thân là một người bạn của mọi người và của các khái niệm. Vì vậy gần như tất cả hành động của Nhật đều có thể quy về việc làm những điều mà Nhật cho là một người bạn sẽ làm, cụ thể là giúp mình và mọi người:
+Nhật tự định vị bản thân là một người bạn của mọi người và của các khái niệm. Gần như tất cả hành động của Nhật đều có thể quy về việc làm những điều mà Nhật cho là một người bạn sẽ làm, cụ thể là giúp mình và mọi người:
 - [Thoát khỏi căng thẳng](../../../../1%20Nhu%20c%E1%BA%A7u/Chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20%C4%91%C3%A1p%20%E1%BB%A9ng/Nhu%20c%E1%BA%A7u%20c%C3%A1%20nh%C3%A2n/Ti%E1%BB%81n%20b%E1%BA%A1c/Gi%C3%BAp%20nh%E1%BB%AFng%20ng%C6%B0%E1%BB%9Di%20xung%20quanh%20tho%C3%A1t%20kh%E1%BB%8Fi%20c%C4%83ng%20th%E1%BA%B3ng.md), 
 - [Trò chuyện vui vẻ và sâu sắc với những người xung quanh](../../../../1%20Nhu%20c%E1%BA%A7u/Chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20%C4%91%C3%A1p%20%E1%BB%A9ng/Nhu%20c%E1%BA%A7u%20c%C3%A1%20nh%C3%A2n/X%C3%A3%20h%E1%BB%99i/Nhu%20c%E1%BA%A7u%20t%C3%ACnh%20c%E1%BA%A3m/Quan%20t%C3%A2m%20%C4%91%E1%BA%BFn%20%C4%91%E1%BB%9Di%20s%E1%BB%91ng%20c%E1%BB%A7a%20nhau/Tr%C3%B2%20chuy%E1%BB%87n%20vui%20v%E1%BA%BB%20v%C3%A0%20s%C3%A2u%20s%E1%BA%AFc%20v%E1%BB%9Bi%20nh%E1%BB%AFng%20ng%C6%B0%E1%BB%9Di%20xung%20quanh.md)
 
@@ -14,7 +14,7 @@ Muốn làm được những điều đó thì cần đạt được những đi
 - [Mọi người không còn phải lo lắng cơm áo gạo tiền nữa](../../../../1%20Nhu%20c%E1%BA%A7u/Chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20%C4%91%C3%A1p%20%E1%BB%A9ng/Nhu%20c%E1%BA%A7u%20s%E1%BB%A9%20m%E1%BA%A1ng/Ph%C3%A1t%20tri%E1%BB%83n%20b%E1%BB%81n%20v%E1%BB%AFng/C%C3%B4ng%20vi%E1%BB%87c/M%E1%BB%8Di%20ng%C6%B0%E1%BB%9Di%20kh%C3%B4ng%20c%C3%B2n%20ph%E1%BA%A3i%20lo%20l%E1%BA%AFng%20c%C6%A1m%20%C3%A1o%20g%E1%BA%A1o%20ti%E1%BB%81n%20n%E1%BB%AFa.md)
 - [Các xung đột về niềm tin được giải quyết triệt để](../../../../1%20Nhu%20c%E1%BA%A7u/Chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20%C4%91%C3%A1p%20%E1%BB%A9ng/Nhu%20c%E1%BA%A7u%20s%E1%BB%A9%20m%E1%BA%A1ng/%C4%90%E1%BB%91i%20tho%E1%BA%A1i/C%C3%A1c%20xung%20%C4%91%E1%BB%99t%20v%E1%BB%81%20ni%E1%BB%81m%20tin%20%C4%91%C6%B0%E1%BB%A3c%20gi%E1%BA%A3i%20quy%E1%BA%BFt%20tri%E1%BB%87t%20%C4%91%E1%BB%83.md)
 
-Nhật vẽ ra [Quả Cầu](../../../T%E1%BB%95%20ch%E1%BB%A9c/Qu%E1%BA%A3%20C%E1%BA%A7u.md) để thực hiện những điều này. Ngoài ra, Nhật cũng còn một số nhu cầu khác, xếp theo tầm quan trọng giảm dần:
+Đọc [Tầm nhìn và kế hoạch của Nhật](./index.md) để xem con đường Nhật giải quyết chúng thế nào. Ngoài ra, Nhật cũng còn một số nhu cầu khác, xếp theo tầm quan trọng giảm dần:
 - [Được tập trung tối đa vào những điều mình đang làm](../../../../1%20Nhu%20c%E1%BA%A7u/Chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20%C4%91%C3%A1p%20%E1%BB%A9ng/Nhu%20c%E1%BA%A7u%20c%C3%A1%20nh%C3%A2n/%C4%90%C6%B0%E1%BB%A3c%20t%E1%BA%ADp%20trung%20t%E1%BB%91i%20%C4%91a%20v%C3%A0o%20nh%E1%BB%AFng%20%C4%91i%E1%BB%81u%20m%C3%ACnh%20%C4%91ang%20l%C3%A0m.md)
 - [Thử nghiệm những điều không ai tin là có thể làm được](../../../../1%20Nhu%20c%E1%BA%A7u/Chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20%C4%91%C3%A1p%20%E1%BB%A9ng/Nhu%20c%E1%BA%A7u%20c%C3%A1%20nh%C3%A2n/Th%C3%BA%20vui/H%E1%BB%8Dc%20h%E1%BB%8Fi,%20tr%E1%BA%A3i%20nghi%E1%BB%87m/Th%E1%BB%AD%20nghi%E1%BB%87m%20nh%E1%BB%AFng%20%C4%91i%E1%BB%81u%20kh%C3%B4ng%20ai%20tin%20l%C3%A0%20c%C3%B3%20th%E1%BB%83%20l%C3%A0m%20%C4%91%C6%B0%E1%BB%A3c.md)
 - [Có bạn đời tâm đầu ý hợp](../../../../1%20Nhu%20c%E1%BA%A7u/Chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20%C4%91%C3%A1p%20%E1%BB%A9ng/Nhu%20c%E1%BA%A7u%20c%C3%A1%20nh%C3%A2n/X%C3%A3%20h%E1%BB%99i/C%C3%B3%20b%E1%BA%A1n%20%C4%91%E1%BB%9Di%20t%C3%A2m%20%C4%91%E1%BA%A7u%20%C3%BD%20h%E1%BB%A3p.md)
@@ -22,7 +22,6 @@ Nhật vẽ ra [Quả Cầu](../../../T%E1%BB%95%20ch%E1%BB%A9c/Qu%E1%BA%A3%20C%
 - [Có cơ thể và tinh thần khoẻ mạnh](../../../../1%20Nhu%20c%E1%BA%A7u/Chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20%C4%91%C3%A1p%20%E1%BB%A9ng/Nhu%20c%E1%BA%A7u%20c%C3%A1%20nh%C3%A2n/K%E1%BB%B9%20n%C4%83ng,%20d%E1%BB%8Bch%20v%E1%BB%A5/S%E1%BB%A9c%20kh%E1%BB%8Fe/C%C3%B3%20c%C6%A1%20th%E1%BB%83%20v%C3%A0%20tinh%20th%E1%BA%A7n%20kho%E1%BA%BB%20m%E1%BA%A1nh.md)
 - [Tự do tài chính](../../../../1%20Nhu%20c%E1%BA%A7u/Chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20%C4%91%C3%A1p%20%E1%BB%A9ng/Nhu%20c%E1%BA%A7u%20c%C3%A1%20nh%C3%A2n/Ti%E1%BB%81n%20b%E1%BA%A1c/T%E1%BB%B1%20do%20t%C3%A0i%20ch%C3%ADnh.md)
 
-Xem thêm:: [Công việc đang làm](./C%C3%B4ng%20vi%E1%BB%87c%20%C4%91ang%20l%C3%A0m.md)
 
 [Nhu cầu cá nhân](../../../../1%20Nhu%20c%E1%BA%A7u/Chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20%C4%91%C3%A1p%20%E1%BB%A9ng/Nhu%20c%E1%BA%A7u%20c%C3%A1%20nh%C3%A2n/index.md) và [Nhu cầu sứ mạng](../../../../1%20Nhu%20c%E1%BA%A7u/Chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20%C4%91%C3%A1p%20%E1%BB%A9ng/Nhu%20c%E1%BA%A7u%20s%E1%BB%A9%20m%E1%BA%A1ng/index.md) tạo ra nhu cầu dự án, nhưng để nhu cầu dự án lên trước 
 
@@ -119,6 +118,7 @@ Cách làm:
 - [Kiếm được tiền từ kiến thức và mối quan hệ của mình](../../../../1%20Nhu%20c%E1%BA%A7u/Chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20%C4%91%C3%A1p%20%E1%BB%A9ng/Nhu%20c%E1%BA%A7u%20c%C3%A1%20nh%C3%A2n/Ti%E1%BB%81n%20b%E1%BA%A1c/Ki%E1%BA%BFm%20%C4%91%C6%B0%E1%BB%A3c%20ti%E1%BB%81n%20t%E1%BB%AB%20ki%E1%BA%BFn%20th%E1%BB%A9c%20v%C3%A0%20m%E1%BB%91i%20quan%20h%E1%BB%87%20c%E1%BB%A7a%20m%C3%ACnh.md): làm công việc tư vấn, huấn luyện, tổ chức sự kiện, gia công giải pháp phần mềm, xây dựng cộng đồng, xây dựng quỹ tín dụng
 - [Gây quỹ](../../../../1%20Nhu%20c%E1%BA%A7u/Chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20%C4%91%C3%A1p%20%E1%BB%A9ng/Nhu%20c%E1%BA%A7u%20d%E1%BB%B1%20%C3%A1n/Nhu%20c%E1%BA%A7u%20c%C3%B4ng%20vi%E1%BB%87c/V%E1%BA%ADn%20h%C3%A0nh/K%E1%BA%BF%20to%C3%A1n/G%C3%A2y%20qu%E1%BB%B9.md)
 - [Hiểu được nhu cầu và nguồn lực xung quanh](../../../../1%20Nhu%20c%E1%BA%A7u/Chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20%C4%91%C3%A1p%20%E1%BB%A9ng/Nhu%20c%E1%BA%A7u%20c%C3%A1%20nh%C3%A2n/X%C3%A3%20h%E1%BB%99i/Hi%E1%BB%83u%20%C4%91%C6%B0%E1%BB%A3c%20nhu%20c%E1%BA%A7u%20v%C3%A0%20ngu%E1%BB%93n%20l%E1%BB%B1c%20xung%20quanh.md)
+- viện Kinh tế, dnvvn
 
 ### [Đi thiền](../../../../1%20Nhu%20c%E1%BA%A7u/Chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20%C4%91%C3%A1p%20%E1%BB%A9ng/Nhu%20c%E1%BA%A7u%20c%C3%A1%20nh%C3%A2n/Ki%E1%BA%BFn%20th%E1%BB%A9c,%20g%C3%B3c%20nh%C3%ACn/%C4%90i%20thi%E1%BB%81n.md)
 Lợi ích khác:

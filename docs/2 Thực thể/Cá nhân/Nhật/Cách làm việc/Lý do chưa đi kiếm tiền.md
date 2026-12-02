@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-09-14T12:21
-updated: 2026-11-29T19:48
+updated: 2026-12-02T13:13
 ---
 Việc nuôi sống Nhật không khó. Nhật chỉ cần được ăn đủ, có một nơi ở yên tĩnh và đủ điện, nước, internet để làm việc, và đã có những thứ đó. Những chi phí khác thì vẫn đang dựa vào mẹ. 
 
@@ -46,8 +46,7 @@ Muốn tập trung vào nghiên cứu, và muốn được tự chủ chuyện n
 [Lý do làm nghiên cứu](./L%C3%BD%20do%20l%C3%A0m%20nghi%C3%AAn%20c%E1%BB%A9u.md). Nên là tốt nhất là kiếm nguồn tài trợ nghiên cứu
 - Lật các giả định
 - Kết nối, xây dựng hệ thống thông tin
-- viện Kinh tế, dnvvn
-- 
+
 ## QC cần những loại tiền nào
 Với những công việc, dự án, chương trình đòi hỏi những điều kiện không dễ để có thể đáp ứng được hết mà không có tiền mà lại rất muốn làm được ngay, tiền sẽ được cấp từ các quỹ, nên chỉ cần nói là QC bắt buộc cần tiền cho các quỹ, không cần liệt kê cụ thể dự án nào cần tiền. 
 

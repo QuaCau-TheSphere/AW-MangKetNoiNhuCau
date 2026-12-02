@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-05-21T23:40
-updated: 2026-10-23T13:09
+updated: 2026-12-02T13:13
 title: Tiêu chí nhận công việc của Nhật
 ---
 Đây là các tiêu chí để Nhật nhận làm một việc gì đó:
@@ -40,3 +40,5 @@ Phải lý giải được sự gấp gáp. Nếu là vì tiền thì phải cho
 - Lúc ngủ và làm việc sẽ để điện thoại ngoài phòng
 
 Với những công việc đòi hỏi nghiên cứu thì không đòi hỏi hạn chót.
+
+[Hướng dẫn sử dụng nguồn lực của Lý Minh Nhật](./H%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn%20s%E1%BB%AD%20d%E1%BB%A5ng%20ngu%E1%BB%93n%20l%E1%BB%B1c.md)

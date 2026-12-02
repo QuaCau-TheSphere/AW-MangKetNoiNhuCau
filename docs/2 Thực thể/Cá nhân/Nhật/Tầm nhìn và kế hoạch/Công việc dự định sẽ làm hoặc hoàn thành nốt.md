@@ -2,9 +2,9 @@
 share: true
 created: 2026-06-26T11:47
 description: Kế hoạch trong tương lai
-updated: 2026-11-21T02:48
+updated: 2026-12-02T13:04
 ---
-Mỗi một mảng hoạt động sẽ có 3 loại công việc chính: tìm hiểu, viết bài, xây dựng. Cái nào nếu có sự ảnh hưởng từ môi trường (có người đặt vấn đề, thuật toán mạng xã hội gợi ý, bản thân Nhật nghĩ ra ý nào đó) thì sẽ được tạm chuyển lên [Công việc đang làm](./C%C3%B4ng%20vi%E1%BB%87c%20%C4%91ang%20l%C3%A0m.md) cho tới khi hết thứ để ghi tiếp. Nếu có người cùng làm chung thì sẽ trở thành một mục riêng ở đó.
+Mỗi một mảng hoạt động sẽ có 3 loại công việc chính: tìm hiểu, viết bài, xây dựng. Cái nào nếu có sự ảnh hưởng từ môi trường (có người đặt vấn đề, thuật toán mạng xã hội gợi ý, bản thân Nhật nghĩ ra ý nào đó) làm Nhật không thể dừng làm nó trong vòng 1 tháng thì sẽ được chuyển lên [Công việc đang làm](./C%C3%B4ng%20vi%E1%BB%87c%20%C4%91ang%20l%C3%A0m.md) cho tới khi không làm tiếp nó trong vòng 1 tháng.
 
 ## A. Xây dựng mạng lưới, hệ sinh thái
 Tìm hiểu:
@@ -18,7 +18,7 @@ Viết:
 - [Các nhóm, cộng đồng, mạng lưới có thể làm gì để việc kết nối được tốt hơn?](../../../../9%20T%C3%A0i%20li%E1%BB%87u/C%C3%A1c%20nh%C3%B3m,%20c%E1%BB%99ng%20%C4%91%E1%BB%93ng,%20m%E1%BA%A1ng%20l%C6%B0%E1%BB%9Bi%20c%C3%B3%20th%E1%BB%83%20l%C3%A0m%20g%C3%AC%20%C4%91%E1%BB%83%20vi%E1%BB%87c%20k%E1%BA%BFt%20n%E1%BB%91i%20%C4%91%C6%B0%E1%BB%A3c%20t%E1%BB%91t%20h%C6%A1n.md)
 - [Hướng dẫn sử dụng nguồn lực](../C%C3%A1ch%20l%C3%A0m%20vi%E1%BB%87c/H%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn%20s%E1%BB%AD%20d%E1%BB%A5ng%20ngu%E1%BB%93n%20l%E1%BB%B1c.md)
 - [Quả Cầu](../../../T%E1%BB%95%20ch%E1%BB%A9c/Qu%E1%BA%A3%20C%E1%BA%A7u.md)
-- làm sao để những công việc không làm cùng lĩnh vực với nhau giảm tải gánh nặng cho nhau
+- Làm sao để những người việc không làm cùng lĩnh vực với nhau giảm tải gánh nặng cho nhau?
 
 Xây dựng:
 - [Thành lập được những nhóm thảo luận về những chủ đề khác nhau](../../../../1%20Nhu%20c%E1%BA%A7u/Chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20%C4%91%C3%A1p%20%E1%BB%A9ng/Nhu%20c%E1%BA%A7u%20d%E1%BB%B1%20%C3%A1n/Th%C3%A0nh%20l%E1%BA%ADp%20%C4%91%C6%B0%E1%BB%A3c%20nh%E1%BB%AFng%20nh%C3%B3m%20th%E1%BA%A3o%20lu%E1%BA%ADn%20v%E1%BB%81%20nh%E1%BB%AFng%20ch%E1%BB%A7%20%C4%91%E1%BB%81%20kh%C3%A1c%20nhau.md)
