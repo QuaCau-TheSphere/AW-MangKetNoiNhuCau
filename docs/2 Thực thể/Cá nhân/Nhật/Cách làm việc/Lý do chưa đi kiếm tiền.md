@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-09-14T12:21
-updated: 2026-12-02T13:13
+updated: 2026-12-03T11:36
 ---
 Việc nuôi sống Nhật không khó. Nhật chỉ cần được ăn đủ, có một nơi ở yên tĩnh và đủ điện, nước, internet để làm việc, và đã có những thứ đó. Những chi phí khác thì vẫn đang dựa vào mẹ. 
 
@@ -41,11 +41,14 @@ Giữa đoàn kết nội bộ và minh bạch
 Nhiều người đã thể hiện sự thèm muốn khi không phải đi làm. Thay vì tự chặt chân mình thì hãy tận dụng lợi thế đó.
 
 ### Nếu làm việc có tiền thì sẽ làm cái gì?
-Như mọi công việc khác thôi. Xem [Các công việc nhận làm](../Ngu%E1%BB%93n%20l%E1%BB%B1c/C%C3%A1c%20c%C3%B4ng%20vi%E1%BB%87c%20nh%E1%BA%ADn%20l%C3%A0m.md), [Tiêu chí nhận công việc](./Ti%C3%AAu%20ch%C3%AD%20nh%E1%BA%ADn%20c%C3%B4ng%20vi%E1%BB%87c.md)
-Muốn tập trung vào nghiên cứu, và muốn được tự chủ chuyện nghiên cứu
-[Lý do làm nghiên cứu](./L%C3%BD%20do%20l%C3%A0m%20nghi%C3%AAn%20c%E1%BB%A9u.md). Nên là tốt nhất là kiếm nguồn tài trợ nghiên cứu
-- Lật các giả định
-- Kết nối, xây dựng hệ thống thông tin
+[Nhật muốn được làm nghiên cứu tự do](./L%C3%BD%20do%20l%C3%A0m%20nghi%C3%AAn%20c%E1%BB%A9u.md). Điều đó có nghĩa là được tự chủ đề tài nghiên cứu. Nên là tốt nhất là kiếm nguồn tài trợ nghiên cứu cho từng đề tài trong [Công việc dự định sẽ làm hoặc hoàn thành nốt](../T%E1%BA%A7m%20nh%C3%ACn%20v%C3%A0%20k%E1%BA%BF%20ho%E1%BA%A1ch/C%C3%B4ng%20vi%E1%BB%87c%20d%E1%BB%B1%20%C4%91%E1%BB%8Bnh%20s%E1%BA%BD%20l%C3%A0m%20ho%E1%BA%B7c%20ho%C3%A0n%20th%C3%A0nh%20n%E1%BB%91t.md)
+
+Nếu là làm công việc theo chỉ đạo của người khác thì sẽ muốn làm những công việc có một trong những yếu tố sau:
+- Nông nghiệp sinh thái
+- Xây dựng hợp tác xã
+- Chất vấn các giả định
+
+Nếu công việc cũng không đạt được những điều đó thì xem [Lời mời sử dụng nguồn lực của Nhật](../Ngu%E1%BB%93n%20l%E1%BB%B1c/C%C3%A1c%20c%C3%B4ng%20vi%E1%BB%87c%20nh%E1%BA%ADn%20l%C3%A0m.md), [Tiêu chí nhận công việc](./Ti%C3%AAu%20ch%C3%AD%20nh%E1%BA%ADn%20c%C3%B4ng%20vi%E1%BB%87c.md).
 
 ## QC cần những loại tiền nào
 Với những công việc, dự án, chương trình đòi hỏi những điều kiện không dễ để có thể đáp ứng được hết mà không có tiền mà lại rất muốn làm được ngay, tiền sẽ được cấp từ các quỹ, nên chỉ cần nói là QC bắt buộc cần tiền cho các quỹ, không cần liệt kê cụ thể dự án nào cần tiền. 
