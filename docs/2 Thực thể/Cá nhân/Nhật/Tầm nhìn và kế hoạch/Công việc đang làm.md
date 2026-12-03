@@ -2,13 +2,13 @@
 share: true
 created: 2026-05-13T21:53
 title: Các công việc đang làm
-updated: 2026-12-02T13:08
+updated: 2026-12-03T11:15
 ---
 Đây là những công việc Nhật đã làm trong ít nhất một tháng qua và chưa thấy sẽ ngừng lại trong vòng một tháng tới. Những việc còn lại sẽ được ghi trong [Công việc dự định sẽ làm hoặc hoàn thành nốt](./C%C3%B4ng%20vi%E1%BB%87c%20d%E1%BB%B1%20%C4%91%E1%BB%8Bnh%20s%E1%BA%BD%20l%C3%A0m%20ho%E1%BA%B7c%20ho%C3%A0n%20th%C3%A0nh%20n%E1%BB%91t.md).
 
 Những công việc nghiên cứu sẽ được dành sự tập trung cao nhất trong đa số thời gian. Những cái sau sẽ làm khi có đề xuất của người khác.
 
-Xem thêm:: [Các công việc nhận làm](../Ngu%E1%BB%93n%20l%E1%BB%B1c/C%C3%A1c%20c%C3%B4ng%20vi%E1%BB%87c%20nh%E1%BA%ADn%20l%C3%A0m.md), [Lý do làm nghiên cứu](../C%C3%A1ch%20l%C3%A0m%20vi%E1%BB%87c/L%C3%BD%20do%20l%C3%A0m%20nghi%C3%AAn%20c%E1%BB%A9u.md)
+Xem thêm:: [Các công việc nhận làm](../Ngu%E1%BB%93n%20l%E1%BB%B1c/C%C3%A1c%20c%C3%B4ng%20vi%E1%BB%87c%20nh%E1%BA%ADn%20l%C3%A0m.md), [Lý do làm nghiên cứu](../C%C3%A1ch%20l%C3%A0m%20vi%E1%BB%87c/L%C3%BD%20do%20l%C3%A0m%20nghi%C3%AAn%20c%E1%BB%A9u.md), [Lý do chưa đi kiếm tiền](../C%C3%A1ch%20l%C3%A0m%20vi%E1%BB%87c/L%C3%BD%20do%20ch%C6%B0a%20%C4%91i%20ki%E1%BA%BFm%20ti%E1%BB%81n.md)
 
 ## Những thứ làm hoàn toàn vì động lực nội sinh
 Nghiên cứu pháp luật
@@ -51,8 +51,6 @@ Một vấn đề khác, là người được giúp một phần vì cần ưu 
 Do có các khóa học hay nên tranh thủ lúc được mở ra, chứ thực ra cũng không muốn ưu tiên lúc này lắm.
 
 Ưu điểm:
-- [Mở rộng mối quan hệ](M%E1%BB%9F%20r%E1%BB%99ng%20m%E1%BB%91i%20quan%20h%E1%BB%87.md)
+- [Mở rộng mối quan hệ](../../../../1%20Nhu%20c%E1%BA%A7u/Chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20%C4%91%C3%A1p%20%E1%BB%A9ng/Nhu%20c%E1%BA%A7u%20d%E1%BB%B1%20%C3%A1n/Nhu%20c%E1%BA%A7u%20c%C3%B4ng%20vi%E1%BB%87c/H%E1%BB%A3p%20t%C3%A1c,%20ph%C3%A1t%20tri%E1%BB%83n%20c%E1%BB%99ng%20%C4%91%E1%BB%93ng/M%E1%BB%9F%20r%E1%BB%99ng%20m%E1%BB%91i%20quan%20h%E1%BB%87.md)
 - [Hiểu được nhu cầu và nguồn lực xung quanh](../../../../1%20Nhu%20c%E1%BA%A7u/Chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20%C4%91%C3%A1p%20%E1%BB%A9ng/Nhu%20c%E1%BA%A7u%20c%C3%A1%20nh%C3%A2n/X%C3%A3%20h%E1%BB%99i/Hi%E1%BB%83u%20%C4%91%C6%B0%E1%BB%A3c%20nhu%20c%E1%BA%A7u%20v%C3%A0%20ngu%E1%BB%93n%20l%E1%BB%B1c%20xung%20quanh.md)
 - Biết được những điều mình không biết là mình không biết
-
-Cơ sở triêts
