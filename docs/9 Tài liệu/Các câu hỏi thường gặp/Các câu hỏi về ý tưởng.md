@@ -67,7 +67,7 @@ Khi lên kế hoạch thi sẽ không nhức đầu
 Thế nên mới cần có những người cùng hỗ trợ mình, vì khi được nói chuyện thì tự động mình sẽ có tâm trí
 
 ## Các vấn đề về tiền
-Với [Các câu hỏi về tiền](C%C3%A1c%20c%C3%A2u%20h%E1%BB%8Fi%20v%E1%BB%81%20ti%E1%BB%81n.md) thì cần xây dựng quỹ chung.
+Với [Các câu hỏi về tiền](./C%C3%A1c%20c%C3%A2u%20h%E1%BB%8Fi%20v%E1%BB%81%20ti%E1%BB%81n.md) thì cần xây dựng quỹ chung.
 
 ## Thấy các nhu cầu này chẳng có gì chung cả
 Chưa vét cạn nhu cầu và mạng lưới xã hội của mình
