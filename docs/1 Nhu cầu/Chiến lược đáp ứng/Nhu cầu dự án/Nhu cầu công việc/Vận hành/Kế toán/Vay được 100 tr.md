@@ -4,8 +4,8 @@ created: 2026-01-04T21:32
 updated: 2026-01-04T21:34
 ---
 ## Những người đang có nhu cầu này
-- [Thịnh](../../../../../../2%20Th%E1%BB%B1c%20th%E1%BB%83/C%C3%A1%20nh%C3%A2n/Th%E1%BB%8Bnh.md)
 - [Quả Cầu](../../../../../../2%20Th%E1%BB%B1c%20th%E1%BB%83/T%E1%BB%95%20ch%E1%BB%A9c/Qu%E1%BA%A3%20C%E1%BA%A7u.md)
+- [Thịnh](../../../../../../2%20Th%E1%BB%B1c%20th%E1%BB%83/C%C3%A1%20nh%C3%A2n/Th%E1%BB%8Bnh.md)
 
 
 ## Việc đáp ứng nhu cầu này đồng thời cũng đáp ứng những nhu cầu sau
