@@ -1,6 +1,6 @@
 ---
 created: 2025-12-30T13:01
-updated: 2026-10-21T14:13
+updated: 2026-12-06T14:33
 share: true
 filename: index
 aliases:
@@ -23,6 +23,8 @@ Triết lý:
 - [Hải lưu và vùng đất](./9%20T%C3%A0i%20li%E1%BB%87u/Tri%E1%BA%BFt%20l%C3%BD/H%E1%BA%A3i%20l%C6%B0u%20v%C3%A0%20v%C3%B9ng%20%C4%91%E1%BA%A5t.md)
 - [Truyện ngụ ngôn về những người mong đợi](./9%20T%C3%A0i%20li%E1%BB%87u/Tri%E1%BA%BFt%20l%C3%BD/Truy%E1%BB%87n%20ng%E1%BB%A5%20ng%C3%B4n%20v%E1%BB%81%20nh%E1%BB%AFng%20ng%C6%B0%E1%BB%9Di%20mong%20%C4%91%E1%BB%A3i.md)
 
-Các câu hỏi xem tại [Các câu hỏi về vận hành](./9%20T%C3%A0i%20li%E1%BB%87u/C%C3%A1c%20c%C3%A2u%20h%E1%BB%8Fi%20th%C6%B0%E1%BB%9Dng%20g%E1%BA%B7p%20(FAQ)/C%C3%A1c%20c%C3%A2u%20h%E1%BB%8Fi%20v%E1%BB%81%20v%E1%BA%ADn%20h%C3%A0nh.md).
+## Xem thêm 
+- [Các câu hỏi thường gặp](./9%20T%C3%A0i%20li%E1%BB%87u/C%C3%A1c%20c%C3%A2u%20h%E1%BB%8Fi%20th%C6%B0%E1%BB%9Dng%20g%E1%BA%B7p/index.md)
+- [Các dự án kết nối nhu cầu, nguồn lực](./9%20T%C3%A0i%20li%E1%BB%87u/C%C3%A1c%20d%E1%BB%B1%20%C3%A1n%20k%E1%BA%BFt%20n%E1%BB%91i%20nhu%20c%E1%BA%A7u,%20ngu%E1%BB%93n%20l%E1%BB%B1c.md)
 
 <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfH5mJFQ93B1USOddJcUy4AQaqSrYNEJyrgHcgaRRpKfXQgrQ/viewform?embedded=true" width="640" height="1960" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
