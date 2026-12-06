@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-09-14T12:21
-updated: 2026-12-03T11:36
+updated: 2026-12-03T12:47
 ---
 Việc nuôi sống Nhật không khó. Nhật chỉ cần được ăn đủ, có một nơi ở yên tĩnh và đủ điện, nước, internet để làm việc, và đã có những thứ đó. Những chi phí khác thì vẫn đang dựa vào mẹ. 
 
@@ -45,7 +45,7 @@ Nhiều người đã thể hiện sự thèm muốn khi không phải đi làm.
 
 Nếu là làm công việc theo chỉ đạo của người khác thì sẽ muốn làm những công việc có một trong những yếu tố sau:
 - Nông nghiệp sinh thái
-- Xây dựng hợp tác xã
+- Xây dựng hợp tác xã hoặc các nhóm tương trợ nhau
 - Chất vấn các giả định
 
 Nếu công việc cũng không đạt được những điều đó thì xem [Lời mời sử dụng nguồn lực của Nhật](../Ngu%E1%BB%93n%20l%E1%BB%B1c/C%C3%A1c%20c%C3%B4ng%20vi%E1%BB%87c%20nh%E1%BA%ADn%20l%C3%A0m.md), [Tiêu chí nhận công việc](./Ti%C3%AAu%20ch%C3%AD%20nh%E1%BA%ADn%20c%C3%B4ng%20vi%E1%BB%87c.md).
