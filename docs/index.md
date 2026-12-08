@@ -1,6 +1,6 @@
 ---
 created: 2025-12-30T13:01
-updated: 2026-12-06T14:33
+updated: 2026-12-07T18:55
 share: true
 filename: index
 aliases:
@@ -25,6 +25,7 @@ Triết lý:
 
 ## Xem thêm 
 - [Các câu hỏi thường gặp](./9%20T%C3%A0i%20li%E1%BB%87u/C%C3%A1c%20c%C3%A2u%20h%E1%BB%8Fi%20th%C6%B0%E1%BB%9Dng%20g%E1%BA%B7p/index.md)
+- [Các nhóm, cộng đồng, mạng lưới có thể làm gì để việc kết nối được tốt hơn?](./9%20T%C3%A0i%20li%E1%BB%87u/C%C3%A1c%20nh%C3%B3m,%20c%E1%BB%99ng%20%C4%91%E1%BB%93ng,%20m%E1%BA%A1ng%20l%C6%B0%E1%BB%9Bi%20c%C3%B3%20th%E1%BB%83%20l%C3%A0m%20g%C3%AC%20%C4%91%E1%BB%83%20vi%E1%BB%87c%20k%E1%BA%BFt%20n%E1%BB%91i%20%C4%91%C6%B0%E1%BB%A3c%20t%E1%BB%91t%20h%C6%A1n.md)
 - [Các dự án kết nối nhu cầu, nguồn lực](./9%20T%C3%A0i%20li%E1%BB%87u/C%C3%A1c%20d%E1%BB%B1%20%C3%A1n%20k%E1%BA%BFt%20n%E1%BB%91i%20nhu%20c%E1%BA%A7u,%20ngu%E1%BB%93n%20l%E1%BB%B1c.md)
 
 <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfH5mJFQ93B1USOddJcUy4AQaqSrYNEJyrgHcgaRRpKfXQgrQ/viewform?embedded=true" width="640" height="1960" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>

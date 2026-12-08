@@ -1,10 +1,11 @@
 ---
-updated: 2026-02-24T13:02
+updated: 2026-12-06T14:59
 created: 2022-10-07T01:57
 share: true
 title: Phân loại nhu cầu
 ---
 Nhu cầu là thứ mà mình thấy còn thiếu hụt. Nếu thiếu nó thì mình ko thấy bản thân mình đc ở trạng thái wellbeing. Có nhiều
+
 ## Phân loại theo lĩnh vực trong đời sống
 - xã hội
 - kinh tế
