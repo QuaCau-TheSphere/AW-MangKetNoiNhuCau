@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-09-14T12:21
-updated: 2026-12-03T12:47
+updated: 2026-12-07T18:57
 ---
 Việc nuôi sống Nhật không khó. Nhật chỉ cần được ăn đủ, có một nơi ở yên tĩnh và đủ điện, nước, internet để làm việc, và đã có những thứ đó. Những chi phí khác thì vẫn đang dựa vào mẹ. 
 
@@ -31,7 +31,7 @@ Trong [Công việc đang làm](../T%E1%BA%A7m%20nh%C3%ACn%20v%C3%A0%20k%E1%BA%B
 ### Giờ mà đi kiếm tiền thì có vấn đề gì?
 Chưa có thời gian tìm cái đúng ý mình. Vì chính bản thân cũng chưa rõ ràng
 [Lý do làm nghiên cứu](./L%C3%BD%20do%20l%C3%A0m%20nghi%C3%AAn%20c%E1%BB%A9u.md)
-[Các câu hỏi về tiền](../../../../9%20T%C3%A0i%20li%E1%BB%87u/C%C3%A1c%20c%C3%A2u%20h%E1%BB%8Fi%20th%C6%B0%E1%BB%9Dng%20g%E1%BA%B7p%20(FAQ)/C%C3%A1c%20c%C3%A2u%20h%E1%BB%8Fi%20v%E1%BB%81%20ti%E1%BB%81n.md)
+[Các câu hỏi về tiền](../../../../9%20T%C3%A0i%20li%E1%BB%87u/C%C3%A1c%20c%C3%A2u%20h%E1%BB%8Fi%20th%C6%B0%E1%BB%9Dng%20g%E1%BA%B7p/C%C3%A1c%20c%C3%A2u%20h%E1%BB%8Fi%20v%E1%BB%81%20ti%E1%BB%81n.md)
 Có những kỳ vọng vô lý
 Không muốn góp tiền cho những thứ không minh bạch. Nếu muốn được hỗ trợ thì hãy minh bạch. 
 Khi không muốn minh bạch thì mới mua bán
@@ -41,11 +41,11 @@ Giữa đoàn kết nội bộ và minh bạch
 Nhiều người đã thể hiện sự thèm muốn khi không phải đi làm. Thay vì tự chặt chân mình thì hãy tận dụng lợi thế đó.
 
 ### Nếu làm việc có tiền thì sẽ làm cái gì?
-[Nhật muốn được làm nghiên cứu tự do](./L%C3%BD%20do%20l%C3%A0m%20nghi%C3%AAn%20c%E1%BB%A9u.md). Điều đó có nghĩa là được tự chủ đề tài nghiên cứu. Nên là tốt nhất là kiếm nguồn tài trợ nghiên cứu cho từng đề tài trong [Công việc dự định sẽ làm hoặc hoàn thành nốt](../T%E1%BA%A7m%20nh%C3%ACn%20v%C3%A0%20k%E1%BA%BF%20ho%E1%BA%A1ch/C%C3%B4ng%20vi%E1%BB%87c%20d%E1%BB%B1%20%C4%91%E1%BB%8Bnh%20s%E1%BA%BD%20l%C3%A0m%20ho%E1%BA%B7c%20ho%C3%A0n%20th%C3%A0nh%20n%E1%BB%91t.md)
+[Nhật muốn được làm nghiên cứu tự do](./L%C3%BD%20do%20l%C3%A0m%20nghi%C3%AAn%20c%E1%BB%A9u.md). Điều đó có nghĩa là được tự chủ đề tài nghiên cứu. Nên là tốt nhất là kiếm nguồn tài trợ nghiên cứu cho từng đề tài trong [Công việc dự định sẽ làm hoặc hoàn thành nốt](../T%E1%BA%A7m%20nh%C3%ACn%20v%C3%A0%20k%E1%BA%BF%20ho%E1%BA%A1ch/C%C3%B4ng%20vi%E1%BB%87c%20d%E1%BB%B1%20%C4%91%E1%BB%8Bnh%20s%E1%BA%BD%20l%C3%A0m%20ho%E1%BA%B7c%20ho%C3%A0n%20th%C3%A0nh%20n%E1%BB%91t.md).
 
 Nếu là làm công việc theo chỉ đạo của người khác thì sẽ muốn làm những công việc có một trong những yếu tố sau:
 - Nông nghiệp sinh thái
-- Xây dựng hợp tác xã hoặc các nhóm tương trợ nhau
+- Xây dựng hợp tác xã hoặc các nhóm tương trợ nhau. Ví dụ như các hoạt động được nêu ra trong [Các nhóm, cộng đồng, mạng lưới có thể làm gì để việc kết nối được tốt hơn?](../../../../9%20T%C3%A0i%20li%E1%BB%87u/C%C3%A1c%20nh%C3%B3m,%20c%E1%BB%99ng%20%C4%91%E1%BB%93ng,%20m%E1%BA%A1ng%20l%C6%B0%E1%BB%9Bi%20c%C3%B3%20th%E1%BB%83%20l%C3%A0m%20g%C3%AC%20%C4%91%E1%BB%83%20vi%E1%BB%87c%20k%E1%BA%BFt%20n%E1%BB%91i%20%C4%91%C6%B0%E1%BB%A3c%20t%E1%BB%91t%20h%C6%A1n.md)
 - Chất vấn các giả định
 
 Nếu công việc cũng không đạt được những điều đó thì xem [Lời mời sử dụng nguồn lực của Nhật](../Ngu%E1%BB%93n%20l%E1%BB%B1c/C%C3%A1c%20c%C3%B4ng%20vi%E1%BB%87c%20nh%E1%BA%ADn%20l%C3%A0m.md), [Tiêu chí nhận công việc](./Ti%C3%AAu%20ch%C3%AD%20nh%E1%BA%ADn%20c%C3%B4ng%20vi%E1%BB%87c.md).
