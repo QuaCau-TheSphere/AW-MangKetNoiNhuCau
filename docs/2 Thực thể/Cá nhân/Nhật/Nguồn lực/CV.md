@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-02-09T13:48
-updated: 2026-11-04T13:10
+updated: 2026-12-09T22:50
 title: CV của Lý Minh Nhật
 description: Kinh nghiệm làm việc trong công ty. Kỹ năng. Dự án, sản phẩm. Buổi nói chuyện. Cộng tác. Giáo dục chính quy. Kiến thức tự học. Các khoá học, tập huấn đã tham gia.
 slug: cv-nhat
@@ -87,6 +87,8 @@ Hệ cử nhân tài năng, Trường Đại học KHTN TP.HCM, ‘10 – ‘14
 - **Giải thưởng:** giải ba đồng đội Olympic Sinh viên Vật lý Quốc gia (2011)
 - **Đề tài tốt nghiệp:** [Khảo sát năng lượng liên kết tĩnh điện trong protease của HIV-1](https://quảcầu.cc/nghien-cuu-khoa-hoc-phong-cach-truyen-tranh?utm_source=CV+Lý+Minh+Nhật+(tiếng+Việt)+(Dự+án%2C+sản+phẩm)&utm_medium=Tập+tin&utm_campaign=&utm_content=&utm_term=)
 
+![Bằng cử nhân.jpg](../../../../attachments/B%E1%BA%B1ng%20c%E1%BB%AD%20nh%C3%A2n.jpg)
+
 ## Kiến thức tự học
 Đây là những bộ môn, lĩnh vực mà Nhật đã tìm hiểu để có một *hệ thống lý thuyết*. Ví dụ như đọc giáo trình, tham dự một khóa học, nghe thảo luận, bài giảng trên YouTube, v.v. Trung bình mỗi chủ đề phải mất ít nhất hai tuần tìm hiểu toàn thời gian. Dù kiến thức về các chủ đề này có thể bị quên, thiếu cập nhật hoặc không đủ sâu, nhưng có lẽ là đủ để khi bắt gặp chủ đề có liên quan cũng có thể nói ngay một vài từ khóa hữu ích, hoặc trao đổi và đặt câu hỏi chuyên môn.
 
@@ -142,3 +144,5 @@ Danh mục được lấy từ [Outline of academic disciplines - Wikipedia](htt
 |      | Đạo và Đời                                                                    | Fred Hub                                                                                                             |
 |      | Diễn đàn Thanh niên Kiến tạo                                                  | Trung tâm Nghiên cứu phát triển bền vững (CSDS)                                                                      |
 |      | Nhập môn Nhiếp ảnh                                                            | Mở                                                                                                                   |
+
+
