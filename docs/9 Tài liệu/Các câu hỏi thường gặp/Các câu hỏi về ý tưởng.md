@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-03-07T13:04
-updated: 2026-12-06T15:02
+updated: 2026-12-09T22:39
 ---
 ## Nhu cầu với ham muốn khác gì nhau?
 Tiếng Việt có nhiều từ thể hiện: cần, nhu cầu, muốn, mong muốn, thèm muốn, ham muốn. Tiếng Anh thì có need, want, desire
@@ -84,7 +84,16 @@ Vậy thì mình chỉ giúp nhau những nhu cầu mà mình có thể giúp nh
 
 ## Cảm giác ngại ngùng khi nhờ vả và mệt mỏi nhưng không nỡ từ chối khi bị nhờ
 
-
-Lấy Nguồn lực của người khác để đáp ứng cho nhu cầu của mình sẽ khác với hướng nguồn lực người khác đáp ứng nhu cầu của họ một cách hiệu quả trước , dư ra nguồn lực rồi họ chia cho mình một ít làm quà. Mình vui vẻ nhận chứ không phải chăm chăm có được từ đầu.
+## Mỗi người tự biết cách đáp ứng nhu cầu nhiều cấp độ của họ
+Lấy nguồn lực của người khác để đáp ứng cho nhu cầu của mình sẽ khác với hướng nguồn lực người khác đáp ứng nhu cầu của họ một cách hiệu quả trước , dư ra nguồn lực rồi họ chia cho mình một ít làm quà. Mình vui vẻ nhận chứ không phải chăm chăm có được từ đầu.
 anh tin là mỗi người tự biết cách đáp ứng nhu cầu nhiều cấp độ của họ, chỉ là họ bị niềm tin giới hạn là ko tự làm được nên đi kêu gọi khắp nơi.
-Và cảm giác mạng lưới đáp ứng nhu cầu như kiểu từ thiện một chiều: người có -> người thiếu
+
+## Từ thiện 
+>Và cảm giác mạng lưới đáp ứng nhu cầu như kiểu từ thiện một chiều: người có -> người thiếu
+
+Điều gì sẽ khiến anh hết cảm giác đó?
+
+
+
+
+Chuyển từ mô hình SWOT 

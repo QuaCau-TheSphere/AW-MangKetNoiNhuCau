@@ -1,18 +1,20 @@
 ---
 share: true
 created: 2026-09-14T12:21
-updated: 2026-12-07T18:57
+updated: 2026-12-09T18:13
 ---
-Việc nuôi sống Nhật không khó. Nhật chỉ cần được ăn đủ, có một nơi ở yên tĩnh và đủ điện, nước, internet để làm việc, và đã có những thứ đó. Những chi phí khác thì vẫn đang dựa vào mẹ. 
-
-Việc đi kiếm tiền là để lấy ngắn nuôi dài. Trong lúc còn có thể không phải quá lo về ngắn thì nên tập trung vào những thứ dài hạn, để đến khi không còn phụ thuộc được thì cái dài đã chạy được đề mình không cần phải lo tới cái ngắn làm gì. Không phải đi kiếm tiền là một lợi thế, không nên phí phạm lợi thế đó.
+Việc nuôi sống Nhật không khó. Nhật chỉ cần được ăn đủ, có một nơi ở yên tĩnh và đủ điện, nước, internet để làm việc, và đã có những thứ đó. Những chi phí khác thì vẫn đang dựa vào mẹ. Đồng ý rằng việc đó có không ít nhược điểm, nhưng Nhật cho rằng trong lúc còn có thể không phải quá lo những thứ ngắn hạn thì nên tập trung vào những thứ dài hạn, để đến khi không còn phụ thuộc được thì cái dài hạn đã chạy được để mình không cần phải lo tới cái ngắn làm gì. Có thể hiểu là để tập trung xây dựng thu nhập thụ động cũng được. Việc không phải đi kiếm tiền là một lợi thế, không nên phí phạm lợi thế đó.
 
 ## FAQ
+### Việc không kiếm ra tiền thì có không bền vững không?
+Có nhiều người cho rằng muốn làm cái gì bền vững thì phải tạo ra tiền. Câu hỏi là có thật là sẽ không bền vững nếu không có tiền không? Đồng ý là tiền khá là tiện lợi, nhưng hiện tại Nhật vẫn đang còn chưa thấy mất thoải mái khi phải sống với sự giới hạn này.
+
+### Việc không đi kiếm tiền có những nhược điểm nào?
+Bị nghe càm ràm, không được chủ động
+
 ### Cứ làm không cho người khác vậy mãi à?
 Chắc vậy.
 
-### Làm cái gì muốn bền vững thì cũng phải ra tiền
-Có thật sẽ không bền vững nếu không có tiền không? Đồng ý là tiền khá là tiện lợi, nếu không có thì sẽ bị giới hạn lựa chọn. Vậy thì hiện tại vẫn đang còn chưa thấy mất thoải mái khi phải sống với sự giới hạn này.
 
 ### Khi nào thì sẽ muốn đi kiếm tiền?
 Công việc thì có nhiều. Cách phân loại công việc cũng thế. Trong mối quan hệ với tiền, có lẽ có thể phân chia thành các loại sau:
@@ -47,6 +49,7 @@ Nếu là làm công việc theo chỉ đạo của người khác thì sẽ mu�
 - Nông nghiệp sinh thái
 - Xây dựng hợp tác xã hoặc các nhóm tương trợ nhau. Ví dụ như các hoạt động được nêu ra trong [Các nhóm, cộng đồng, mạng lưới có thể làm gì để việc kết nối được tốt hơn?](../../../../9%20T%C3%A0i%20li%E1%BB%87u/C%C3%A1c%20nh%C3%B3m,%20c%E1%BB%99ng%20%C4%91%E1%BB%93ng,%20m%E1%BA%A1ng%20l%C6%B0%E1%BB%9Bi%20c%C3%B3%20th%E1%BB%83%20l%C3%A0m%20g%C3%AC%20%C4%91%E1%BB%83%20vi%E1%BB%87c%20k%E1%BA%BFt%20n%E1%BB%91i%20%C4%91%C6%B0%E1%BB%A3c%20t%E1%BB%91t%20h%C6%A1n.md)
 - Chất vấn các giả định
+- Không có gì phải giữ bí mật, trừ phi thấy được sự nguy hại của nó cho người khác
 
 Nếu công việc cũng không đạt được những điều đó thì xem [Lời mời sử dụng nguồn lực của Nhật](../Ngu%E1%BB%93n%20l%E1%BB%B1c/C%C3%A1c%20c%C3%B4ng%20vi%E1%BB%87c%20nh%E1%BA%ADn%20l%C3%A0m.md), [Tiêu chí nhận công việc](./Ti%C3%AAu%20ch%C3%AD%20nh%E1%BA%ADn%20c%C3%B4ng%20vi%E1%BB%87c.md).
 

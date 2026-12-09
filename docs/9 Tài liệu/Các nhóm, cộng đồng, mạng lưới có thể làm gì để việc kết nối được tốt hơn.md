@@ -9,6 +9,8 @@ Bạn có một nhóm chat sau một sự kiện, khóa học, và sau . Hoặc 
 Hoặc bạn chỉ là người ủng hộ vòng ngoài chứ không có dự định tham gia sứ mạng đó, nhưng
 Không có một sứ mạng rõ ràng hoặc sứ mạng cơ bản đã hoàn thành
 
+Ngoài việc đi ăn hoặc tổ chức các buổi dã ngoại thì nguồn lực vẫn nằm im ở đó
+
 Nhóm, cộng đồng, mạng lưới của bạn có mong muốn kết nối được với nhau. Thông thường việc gặp gỡ sẽ được xảy ra ở các buổi gặp mặt ăn uống hoặc các buổi hội thảo, chuyên đề. Sau các buổi đó sẽ có những nhóm Zalo, Messenger để giữ liên lạc. Nhưng sau đó nếu không có những hoạt động  thì nhóm sẽ mất dần chất lượng do chỉ còn để quảng cáo dự án.
 
 2 điều cốt yếu:

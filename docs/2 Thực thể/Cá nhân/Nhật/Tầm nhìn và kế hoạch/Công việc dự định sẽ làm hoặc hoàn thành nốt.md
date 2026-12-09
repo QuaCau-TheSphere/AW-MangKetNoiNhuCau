@@ -2,7 +2,7 @@
 share: true
 created: 2026-06-26T11:47
 description: Kế hoạch trong tương lai
-updated: 2026-12-02T13:04
+updated: 2026-12-08T15:25
 ---
 Mỗi một mảng hoạt động sẽ có 3 loại công việc chính: tìm hiểu, viết bài, xây dựng. Cái nào nếu có sự ảnh hưởng từ môi trường (có người đặt vấn đề, thuật toán mạng xã hội gợi ý, bản thân Nhật nghĩ ra ý nào đó) làm Nhật không thể dừng làm nó trong vòng 1 tháng thì sẽ được chuyển lên [Công việc đang làm](./C%C3%B4ng%20vi%E1%BB%87c%20%C4%91ang%20l%C3%A0m.md) cho tới khi không làm tiếp nó trong vòng 1 tháng.
 
@@ -95,6 +95,7 @@ Xây dựng:
 - [Tạo môi trường để những người thù ghét người khác muốn trò chuyện với người họ thù ghét](../../../../1%20Nhu%20c%E1%BA%A7u/Chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20%C4%91%C3%A1p%20%E1%BB%A9ng/Nhu%20c%E1%BA%A7u%20s%E1%BB%A9%20m%E1%BA%A1ng/%C4%90%E1%BB%91i%20tho%E1%BA%A1i/%C4%90%E1%BB%91i%20di%E1%BB%87n/T%E1%BA%A1o%20m%C3%B4i%20tr%C6%B0%E1%BB%9Dng%20%C4%91%E1%BB%83%20nh%E1%BB%AFng%20ng%C6%B0%E1%BB%9Di%20th%C3%B9%20gh%C3%A9t%20ng%C6%B0%E1%BB%9Di%20kh%C3%A1c%20mu%E1%BB%91n%20tr%C3%B2%20chuy%E1%BB%87n%20v%E1%BB%9Bi%20ng%C6%B0%E1%BB%9Di%20h%E1%BB%8D%20th%C3%B9%20gh%C3%A9t.md)
 	- Đưa thông điệp đến một người mà không cần nói trực tiếp
 - [Đặt câu hỏi cho những người tin rằng mình vĩnh viễn lệ thuộc vào người khác](../../../../1%20Nhu%20c%E1%BA%A7u/Chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20%C4%91%C3%A1p%20%E1%BB%A9ng/Nhu%20c%E1%BA%A7u%20c%C3%A1%20nh%C3%A2n/Ki%E1%BA%BFn%20th%E1%BB%A9c,%20g%C3%B3c%20nh%C3%ACn/%C4%90%E1%BA%B7t%20c%C3%A2u%20h%E1%BB%8Fi%20cho%20nh%E1%BB%AFng%20ng%C6%B0%E1%BB%9Di%20tin%20r%E1%BA%B1ng%20m%C3%ACnh%20v%C4%A9nh%20vi%E1%BB%85n%20l%E1%BB%87%20thu%E1%BB%99c%20v%C3%A0o%20ng%C6%B0%E1%BB%9Di%20kh%C3%A1c.md)
+- [Đặt câu hỏi về những lợi ích của nhau](%C4%90%E1%BA%B7t%20c%C3%A2u%20h%E1%BB%8Fi%20v%E1%BB%81%20nh%E1%BB%AFng%20l%E1%BB%A3i%20%C3%ADch%20c%E1%BB%A7a%20nhau.md)
 - Cơ chế để luôn phân bổ được lợi ích để tiếp tục ở lại với nhau. Làm sao để một nhóm người là những người quan tâm đến một người đem lại điều tốt nhất cho người đó, với các bộ niềm tin khác nhau. Có được câu trả lời từ người không muốn trả lời
 - Kho thông tin về những người đang được người khác cần họ nói chuyện với mình
 
