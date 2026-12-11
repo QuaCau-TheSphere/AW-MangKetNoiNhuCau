@@ -2,29 +2,20 @@
 share: true
 created: 2026-09-12T23:26
 title: Các nhóm, cộng đồng, mạng lưới có thể làm gì để việc kết nối được tốt hơn?
-updated: 2026-12-08T12:53
+updated: 2026-12-10T13:02
 ---
 ## Vấn đề
-Bạn có một nhóm chat sau một sự kiện, khóa học, và sau . Hoặc bạn 
-Hoặc bạn chỉ là người ủng hộ vòng ngoài chứ không có dự định tham gia sứ mạng đó, nhưng
-Không có một sứ mạng rõ ràng hoặc sứ mạng cơ bản đã hoàn thành
-
-Ngoài việc đi ăn hoặc tổ chức các buổi dã ngoại thì nguồn lực vẫn nằm im ở đó
-
-Nhóm, cộng đồng, mạng lưới của bạn có mong muốn kết nối được với nhau. Thông thường việc gặp gỡ sẽ được xảy ra ở các buổi gặp mặt ăn uống hoặc các buổi hội thảo, chuyên đề. Sau các buổi đó sẽ có những nhóm Zalo, Messenger để giữ liên lạc. Nhưng sau đó nếu không có những hoạt động  thì nhóm sẽ mất dần chất lượng do chỉ còn để quảng cáo dự án.
+Xung quanh ta luôn có những nguồn lực tiềm năng nhưng chưa được biết tới và sử dụng hiệu quả. Đó có thể là những mối quan hệ bạn đang có; bạn và họ đều sẵn sàng giúp nhau nhưng không biết phải làm sao để chuyển hóa sự sẵn sàng đó thành một hoạt động có lợi cho cả hai. Hoặc có thể bạn đã xây dựng các sự kiện, chương trình, dự án, và thu hút được nhiều người tham dự, và bạn có được một nhóm chat. Nhưng sau khi chúng kết thúc thì thấy tỉ lệ tương tác với bạn sau sự kiện thấp, và nhóm chat dần biến thành nơi để mọi người quảng cáo. Liệu có cách nào làm tăng giá trị của các nhóm chat này không?
 
 2 điều cốt yếu:
-- Làm sao để thấy nhau được rõ hơn
-- Làm sao để đáp ứng được nhu cầu đang chiếm lấy tâm trí của mỗi người
-
-Từ các quan sát đó
+- Làm sao để biết được những nhu cầu và nguồn lực của nhau?
+- Làm sao để giúp người khác đáp ứng nhu cầu của họ, đặc biệt là khi nguồn lực của mình không đáp ứng được?
 
 Mà. Phải giải quyết được vấn đề mọi người chỉ quan tâm. Mình nghĩ là bằng cách Kết nối mạng lưới của bạn với các mạng lưới khác, nhất là mạng lưới của từng thành viên
-Ai trong chúng ta cũng đều ở trong nhiều nhóm, mạng lưới khác nhau. Ví dụ như nhóm gia đình, bạn bè, cộng đồng cùng sở thích, mạng lưới nghề nghiệp, v.v. Mạng lưới của bạn cũng chỉ là một trong những mạng lưới đó. Nếu có ai trong mạng lưới của bạn cũng đang muốn phát triển một mạng lưới khác, không có lý do gì mạng lưới của bạn cũng không cùng tham gia được với họ.
 
-Việc kết nối không nên chỉ là trong nội bộ với nhau mà còn là với các mạng lưới khác. Cùng với nhau, mạng lưới của bạn sẽ không chỉ là một mạng lưới, mà sẽ trở thành một mạng lưới các mạng lưới, từ đó sẽ dễ dàng [đưa tài nguyên tốt nhất cho nhu cầu của thành viên một cách nhanh nhất](%C4%91%C6%B0a%20t%C3%A0i%20nguy%C3%AAn%20t%E1%BB%91t%20nh%E1%BA%A5t%20cho%20nhu%20c%E1%BA%A7u%20c%E1%BB%A7a%20th%C3%A0nh%20vi%C3%AAn%20m%E1%BB%99t%20c%C3%A1ch%20nhanh%20nh%E1%BA%A5t.md).
+Mỗi thành viên trong ABG Alumni cũng đều ở trong nhiều nhóm, cộng đồng, mạng lưới khác nhau. Đó có thể là nhóm gia đình, bạn bè, cộng đồng cùng sở thích, mạng lưới nghề nghiệp, v.v. ABG Alumni cũng chỉ là một trong những mạng lưới đó của họ. Nếu những mạng lưới đó cần nguồn lực gì mà ABG Alumni có thể đáp ứng, không có lý do gì ABG Alumni không tìm cách hỗ trợ. Nếu có ai trong ABG Alumni cũng đang muốn phát triển một mạng lưới khác, không có lý do gì ABG Alumni không hỗ trợ họ xây dựng nó.
 
-Các nhu cầu và nguồn lực trong cộng đồng chưa được thấy rõ, khiến cho việc kết nối, làm chung với nhau vẫn chủ yếu loanh quanh ở các dự án mà nhóm sáng lập tạo ra, chứ không phải giữa những người có những ưu tiên khác nhưng vẫn quan tâm đến hoạt động này. Hoạt động cuối buổi tuy 
+Như vậy, việc kết nối không nên chỉ là trong nội bộ với nhau mà còn là với các mạng lưới khác. Cùng với nhau, ABG Alumni sẽ không chỉ là một mạng lưới, mà sẽ trở thành một mạng lưới các mạng lưới, từ đó sẽ dễ dàng [đưa tài nguyên tốt nhất cho nhu cầu của thành viên một cách nhanh nhất](https://obsidian.quảcầu.cc/📜Tài%20nguyên/Giải%20pháp%20kỹ%20thuật/Học%20tập/Làm%20sao%20để%20một%20người%20có%20thể%20tìm%20đến%20tài%20nguyên%20tốt%20nhất%20cho%20nhu%20cầu%20của%20mình%20một%20cách%20nhanh%20nhất?utm_source=Vault+A+Mạng+kết+nối+nhu+cầu+-+nguồn+lực+(Tài+nguyên)&utm_medium=Vault&utm_campaign=C1&utm_content=9+Tài+liệu%2FCác+nhóm%2C+cộng+đồng%2C+mạng+lưới+có+thể+làm+gì+để+việc+kết+nối+được+tốt+hơn.md&utm_term=).
 
 ## Hoạt động đề xuất 
 - Tổ chức các buổi cùng nhìn về các nhu cầu và nguồn lực của bản thân và của nhau
@@ -57,3 +48,7 @@ Các dự án cá nhân luôn có nguy cơ bị gác lại để ưu tiên việ
 Tránh việc hết tài trợ thì hết dự án. 
 
 - cộng đồng cùng ý hướng
+
+
+
+Các nhu cầu và nguồn lực trong cộng đồng chưa được thấy rõ, khiến cho việc kết nối, làm chung với nhau vẫn chủ yếu loanh quanh ở các dự án mà nhóm sáng lập tạo ra, chứ không phải giữa những người có những ưu tiên khác nhưng vẫn quan tâm đến hoạt động này. Hoạt động cuối buổi tuy 
