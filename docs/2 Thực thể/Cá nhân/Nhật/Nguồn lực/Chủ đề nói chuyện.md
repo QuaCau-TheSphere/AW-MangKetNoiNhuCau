@@ -1,12 +1,10 @@
 ---
 share: true
 created: 2026-02-03T16:30
-updated: 2026-10-23T13:08
+updated: 2026-12-09T23:10
 title: Những chủ đề Nhật chia sẻ được
 ---
-Dưới đây là các gợi ý về chủ đề cho một buổi nói chuyện mà Nhật cảm thấy có thể mở được. Nhật cảm thấy như vậy là vì các chủ đề này Nhật muốn chia sẻ cho mọi người và đã có một thời gian nhất định để khảo sát một cách có hệ thống, nên có thể trình bày một cách tương đối mạch lạc và lường trước được đa số các câu hỏi từ người nghe.
-
-Các chủ đề được chia thành 4 nhóm:
+Dưới đây là các gợi ý về chủ đề cho một buổi nói chuyện mà Nhật cảm thấy có một lượng hiểu biết đủ để xác suất nói sai là chấp nhận được và có thể trình bày một cách tương đối mạch lạc. Các chủ đề được chia thành 5 nhóm:
 - Xây dựng mạng lưới, hệ sinh thái
 - Kiếm tiền
 - Quản lý dự án và công cụ nghĩ
