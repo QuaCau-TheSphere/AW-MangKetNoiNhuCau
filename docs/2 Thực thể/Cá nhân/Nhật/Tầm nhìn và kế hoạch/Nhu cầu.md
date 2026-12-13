@@ -1,6 +1,6 @@
 ---
 created: 2022-10-07T01:57
-updated: 2026-12-02T13:13
+updated: 2026-12-12T22:34
 share: true
 title: Nhu cầu của Nhật
 description: Gần như tất cả hành động của Nhật đều có thể quy về việc giúp mình và mọi người (1) thoát khỏi căng thẳng và (2) trò chuyện vui vẻ và sâu sắc với những người xung quanh.
@@ -64,6 +64,8 @@ Các bài đăng trên Facebook ít người tương tác, dẫn đến ít đư
 Em cũng có thể mời cà phê những người em nghĩ là có sự quan tâm để hỏi thêm, nhưng một phần em cũng đang chạy nhiều đầu việc hay dự án khác nên cũng không chú tâm vào chuyện này hoàn toàn được. Em cũng hiểu là muốn nó chạy nhanh thì mình phải dành thời gian vào nó hơn, tức là biết nói không với những dự án khác, nhưng em nghĩ là tất cả các dự án đều có mối liên hệ với nhau; việc dành thời gian cho chúng cũng sẽ cho mình sự đa dạng mà dự án này cần có. Em cũng không có tiền để thuê ai. Tuy vậy, cũng có nhiều người mời cà phê em, và em cũng làm chung với những người khác ở những dự án khác, và ở đó em cũng giới thiệu ý tưởng này cho họ và được họ cho ý kiến, nên cũng không thể nói là dự án này đang giậm chân tại chỗ. Nên em cho rằng với lượng thời gian em đang cho dự án như hiện tại, nó vẫn còn những cách chưa được sử dụng để có thể phát triển nhanh hơn.
 
 Em nghĩ đây là vấn đề thuộc các nhóm sau: thiếu định hướng, thiếu phản biện chiến lược, thiếu người đồng hành, thiếu kinh nghiệm thực tiễn.
+
+Tạo ra các bài có sự viral mà không cần đăng trên mạng xã hội
 
 ### [Hiểu được nhu cầu và nguồn lực xung quanh](../../../../1%20Nhu%20c%E1%BA%A7u/Chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20%C4%91%C3%A1p%20%E1%BB%A9ng/Nhu%20c%E1%BA%A7u%20c%C3%A1%20nh%C3%A2n/X%C3%A3%20h%E1%BB%99i/Hi%E1%BB%83u%20%C4%91%C6%B0%E1%BB%A3c%20nhu%20c%E1%BA%A7u%20v%C3%A0%20ngu%E1%BB%93n%20l%E1%BB%B1c%20xung%20quanh.md)
 - [Biết được thêm về cuộc sống của những người quanh mình](../../../../1%20Nhu%20c%E1%BA%A7u/Chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20%C4%91%C3%A1p%20%E1%BB%A9ng/Nhu%20c%E1%BA%A7u%20c%C3%A1%20nh%C3%A2n/X%C3%A3%20h%E1%BB%99i/Bi%E1%BA%BFt%20%C4%91%C6%B0%E1%BB%A3c%20th%C3%AAm%20v%E1%BB%81%20cu%E1%BB%99c%20s%E1%BB%91ng%20c%E1%BB%A7a%20nh%E1%BB%AFng%20ng%C6%B0%E1%BB%9Di%20quanh%20m%C3%ACnh.md)
