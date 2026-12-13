@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-10-20T21:20
-updated: 2026-12-02T13:18
+updated: 2026-12-11T20:45
 title: Tầm nhìn và kế hoạch của Nhật
 ---
 ![](https://images.prismic.io/sketchplanations/Z2QwVpbqstJ98rsf_SP904-The3BricklayersParable.png?auto=format%2Ccompress&fit=max&w=1920)
@@ -18,18 +18,17 @@ Muốn làm được những điều đó thì cần đạt được những đi
 Các tầm nhìn này được thúc đẩy từ [các nhu cầu của Nhật](./Nhu%20c%E1%BA%A7u.md).
 
 ## Mục tiêu (goal)
-- [Xây dựng các nhóm tương trợ nhau](./X%C3%A2y%20d%E1%BB%B1ng%20c%C3%A1c%20nh%C3%B3m%20t%C6%B0%C6%A1ng%20tr%E1%BB%A3%20nhau.md)
-- Tạo điều kiện để các cuộc trò chuyện về niềm tin của nhau được diễn ra
+- [Xây dựng các nhóm tương trợ nhau](../../../../1%20Nhu%20c%E1%BA%A7u/Chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20%C4%91%C3%A1p%20%E1%BB%A9ng/Nhu%20c%E1%BA%A7u%20s%E1%BB%A9%20m%E1%BA%A1ng/X%C3%A2y%20d%E1%BB%B1ng%20c%C3%A1c%20nh%C3%B3m%20t%C6%B0%C6%A1ng%20tr%E1%BB%A3%20nhau.md)
+- [Tạo điều kiện để các cuộc trò chuyện về niềm tin của nhau được diễn ra](../../../../1%20Nhu%20c%E1%BA%A7u/Chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20%C4%91%C3%A1p%20%E1%BB%A9ng/Nhu%20c%E1%BA%A7u%20s%E1%BB%A9%20m%E1%BA%A1ng/%C4%90%E1%BB%91i%20tho%E1%BA%A1i/T%E1%BA%A1o%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n%20%C4%91%E1%BB%83%20c%C3%A1c%20cu%E1%BB%99c%20tr%C3%B2%20chuy%E1%BB%87n%20v%E1%BB%81%20ni%E1%BB%81m%20tin%20c%E1%BB%A7a%20nhau%20%C4%91%C6%B0%E1%BB%A3c%20di%E1%BB%85n%20ra.md)
 
 Các mục tiêu cụ thể hơn được ghi trong [Công việc dự định sẽ làm hoặc hoàn thành nốt](./C%C3%B4ng%20vi%E1%BB%87c%20d%E1%BB%B1%20%C4%91%E1%BB%8Bnh%20s%E1%BA%BD%20l%C3%A0m%20ho%E1%BA%B7c%20ho%C3%A0n%20th%C3%A0nh%20n%E1%BB%91t.md). 
 
 ## Tác vụ (task)
 Một cách tổng quan thì có thể xem tại bài [Công việc đang làm](./C%C3%B4ng%20vi%E1%BB%87c%20%C4%91ang%20l%C3%A0m.md). Đối với các tác vụ cụ thể hơn, do chúng thay đổi thường xuyên nên việc ghi chép lại mất thời gian mà cũng nhanh lỗi thời. Cách tốt nhất là tự động hóa việc thu thập và công khai dữ liệu (như dùng kính thông minh hoặc phần mềm theo dõi hoạt động), nhưng việc đó chưa cần thiết lúc này. Cách gần nhất để biết là xem hoạt động trên:
+- [Discord Quả Cầu](https://doi-thoai.fly.dev/discordQC.7i.1)
 - [GitHub](https://github.com/ooker777):
   <img src="http://ghchart.rshah.org/ooker777"/>
 - Google Calendar:
 <iframe src="https://calendar.google.com/calendar/embed?src=lyminhnhat911%40gmail.com&ctz=Asia%2FHo_Chi_Minh" style="border: 0" width="800" height="600" frameborder="0" scrolling="no"></iframe>
-- Discord
-
 ## Xem thêm
 - [Mục lục về Nhật](../index.md)
