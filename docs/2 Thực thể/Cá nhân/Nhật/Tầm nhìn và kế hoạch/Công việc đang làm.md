@@ -2,7 +2,7 @@
 share: true
 created: 2026-05-13T21:53
 title: Các công việc đang làm
-updated: 2026-12-03T11:15
+updated: 2026-12-11T22:44
 ---
 Đây là những công việc Nhật đã làm trong ít nhất một tháng qua và chưa thấy sẽ ngừng lại trong vòng một tháng tới. Những việc còn lại sẽ được ghi trong [Công việc dự định sẽ làm hoặc hoàn thành nốt](./C%C3%B4ng%20vi%E1%BB%87c%20d%E1%BB%B1%20%C4%91%E1%BB%8Bnh%20s%E1%BA%BD%20l%C3%A0m%20ho%E1%BA%B7c%20ho%C3%A0n%20th%C3%A0nh%20n%E1%BB%91t.md).
 
@@ -12,6 +12,7 @@ Xem thêm:: [Các công việc nhận làm](../Ngu%E1%BB%93n%20l%E1%BB%B1c/C%C3%
 
 ## Những thứ làm hoàn toàn vì động lực nội sinh
 Nghiên cứu pháp luật
+Lịch sử Việt Nam và thế giới thế kỷ 20
 
 ### [Xây dựng kho tài nguyên cộng đồng](../../../../1%20Nhu%20c%E1%BA%A7u/Chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20%C4%91%C3%A1p%20%E1%BB%A9ng/Nhu%20c%E1%BA%A7u%20d%E1%BB%B1%20%C3%A1n/Nhu%20c%E1%BA%A7u%20c%C3%B4ng%20vi%E1%BB%87c/Vi%E1%BA%BFt%20v%C3%A0%20chia%20s%E1%BA%BB%20tri%20th%E1%BB%A9c/X%C3%A2y%20d%E1%BB%B1ng%20kho%20t%C3%A0i%20nguy%C3%AAn%20c%E1%BB%99ng%20%C4%91%E1%BB%93ng.md)
 - Tổng hợp tài liệu và viết bài để trả lời các câu hỏi của mọi người hoặc đưa ra phản hồi cho các sản phẩm của họ
