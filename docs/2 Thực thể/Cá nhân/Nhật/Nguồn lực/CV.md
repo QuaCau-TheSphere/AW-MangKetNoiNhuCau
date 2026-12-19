@@ -1,12 +1,13 @@
 ---
 share: true
 created: 2026-02-09T13:48
-updated: 2026-12-10T12:21
+updated: 2026-12-19T17:02
 title: CV của Lý Minh Nhật
 description: Kinh nghiệm làm việc trong công ty. Kỹ năng. Dự án, sản phẩm. Buổi nói chuyện. Cộng tác. Giáo dục chính quy. Kiến thức tự học. Các khoá học, tập huấn đã tham gia.
 slug: cv-nhat
 utm: utm_source=CV+Lý+Minh+Nhật+(tiếng+Việt)+(Dự+án%2C+sản+phẩm)&utm_medium=Tập+tin&utm_campaign=&utm_content=&utm_term=
 ---
+# <a href="Ξ Thiết lập/Ảnh/CV Nhật.pdf" title="Bấm vào đây để xem bản PDF" >CV của Lý Minh Nhật</a> 
 # [CV của Lý Minh Nhật](../../../../attachments/CV%20Nh%E1%BA%ADt.pdf)
 ## Kinh nghiệm làm việc trong công ty
 ```mermaid
