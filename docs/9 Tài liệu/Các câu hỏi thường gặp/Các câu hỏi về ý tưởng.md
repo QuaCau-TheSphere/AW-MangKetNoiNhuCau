@@ -4,7 +4,7 @@ created: 2026-03-07T13:04
 updated: 2026-12-09T22:39
 ---
 ## Nhu cầu với ham muốn khác gì nhau?
-Tiếng Việt có nhiều từ thể hiện: cần, nhu cầu, muốn, mong muốn, thèm muốn, ham muốn. Tiếng Anh thì có need, want, desire
+Tiếng Việt có nhiều từ thể hiện: cần, nhu cầu, muốn, mong muốn, thèm muốn, ham muốn, mong cầu, mong chờ, mong đợi, tr trông đợi, mong mỏi, mong ngóng, khao khát. Tiếng Anh thì mình biết có need, want, desire
 
 Có nhiều định nghĩa khác nhau về cần (need) và muốn (want):
 - Đối với những người theo giao tiếp phi bạo lực, chỉ những khái niệm được liệt kê trong [Nhu cầu phổ quát](../../1%20Nhu%20c%E1%BA%A7u/Nhu%20c%E1%BA%A7u%20ph%E1%BB%95%20qu%C3%A1t/index.md) mới là nhu cầu thực sự, còn những thứ khác chỉ cách thức để ta đáp ứng nhu cầu của mình. Những cách thức ấy gọi là ham muốn
