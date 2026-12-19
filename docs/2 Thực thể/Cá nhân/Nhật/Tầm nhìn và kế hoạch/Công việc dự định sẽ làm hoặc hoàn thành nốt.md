@@ -45,6 +45,7 @@ Xây dựng:
 Tìm hiểu:
 - Ink and switch
 - PTA với graph language
+- https://en.wikipedia.org/wiki/Semantic_wiki
 
 Viết:
 - Silo thông tin
