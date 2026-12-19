@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-09-12T23:26
-updated: 2026-12-13T13:12
+updated: 2026-12-18T03:46
 title: Các nhóm, cộng đồng, mạng lưới có thể làm gì để việc kết nối được tốt hơn?
 blog: done
 ---
@@ -35,8 +35,8 @@ Từ dữ liệu về các nhu cầu và nguồn lực được ghi nhận, ta c
 Để những người quản lý mạng lưới quản lý được nhu cầu và nguồn lực xung quanh mình hiệu quả hơn, hệ thống quản lý dữ liệu của từng thành viên phải giúp họ sử dụng và đóng góp dữ liệu vào các mạng lưới một cách dễ dàng. Nếu có thể làm việc đó tự động thì càng tốt.
 
 Ví dụ:
-- CLB tiêu dùng: có sự chọn lọc theo một giá trị nào đấy, ví dụ như chỉ có các sản phẩm thủ công
-- Cổng thông tin doanh nghiệp và sản phẩm: không có sự chọn lọc về giá trị. Có lẽ nó không khác gì sàn thương mại điện tử
+- CLB tiêu dùng: hàm ý có sự chọn lọc theo một giá trị mà một nhóm khách hàng muốn hướng tới, ví dụ như chỉ có các sản phẩm thủ công
+- Cổng thông tin doanh nghiệp và sản phẩm: không có hàm ý về sự chọn lọc theo giá trị. Có lẽ nó không khác gì sàn thương mại điện tử
 
 #### Lập một quỹ chung với nhau
 Các dự án cá nhân luôn có nguy cơ bị gác lại để ưu tiên việc mưu sinh. Để hỗ trợ các thành viên tiếp cận nguồn vốn, xây dựng thói quen tiết kiệm và tăng cường khả năng tự chủ tài chính được tốt hơn, cộng đồng của bạn có thể lập một quỹ tín dụng vi mô. Có thể tham khảo mô hình từ [Quỹ Đồng Hành](https://docs.google.com/document/u/0/d/1A5eW3CkKm55YSxaODh50mr_DDLG0ssM9DTOt3emef5I).
@@ -46,3 +46,5 @@ Tránh việc hết tài trợ thì hết dự án.
 - cộng đồng cùng ý hướng
 
 Các nhu cầu và nguồn lực trong cộng đồng chưa được thấy rõ, khiến cho việc kết nối, làm chung với nhau vẫn chủ yếu loanh quanh ở các dự án mà nhóm sáng lập tạo ra, chứ không phải giữa những người có những ưu tiên khác nhưng vẫn quan tâm đến hoạt động này. Hoạt động cuối buổi tuy 
+
+Các liên kết lỏng, ít tiếp xúc
