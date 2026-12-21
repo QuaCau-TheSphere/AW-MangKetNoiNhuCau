@@ -1,13 +1,12 @@
 ---
 share: true
 created: 2026-02-09T13:48
-updated: 2026-12-19T17:02
+updated: 2026-12-21T20:35
 title: CV của Lý Minh Nhật
 description: Kinh nghiệm làm việc trong công ty. Kỹ năng. Dự án, sản phẩm. Buổi nói chuyện. Cộng tác. Giáo dục chính quy. Kiến thức tự học. Các khoá học, tập huấn đã tham gia.
 slug: cv-nhat
 utm: utm_source=CV+Lý+Minh+Nhật+(tiếng+Việt)+(Dự+án%2C+sản+phẩm)&utm_medium=Tập+tin&utm_campaign=&utm_content=&utm_term=
 ---
-# <a href="Ξ Thiết lập/Ảnh/CV Nhật.pdf" title="Bấm vào đây để xem bản PDF" >CV của Lý Minh Nhật</a> 
 # [CV của Lý Minh Nhật](../../../../attachments/CV%20Nh%E1%BA%ADt.pdf)
 ## Kinh nghiệm làm việc trong công ty
 ```mermaid
@@ -28,14 +27,14 @@ Nhân viên kinh doanh GM Mall: active, 2/2025, 6/2025
 - **Môi trường thực thi:** Deno
 - **Framework:** Fresh, Preact, Gatsby
 - **Web builder:** Lume (TypeScript), Mkdocs (Python), WordPress (PHP) 
-- **Server, network:** Deno Deploy, DirectAdmin, WinSCP
+- **Server, network:** Fly, Deno Deploy, DirectAdmin, WinSCP
 
 #### Khác
 - **Ngôn ngữ:** Python, AutoHotKey, PowerShell, sed/grep/awk, bash
 - **Quản lý kiến thức:** Graphviz, Obsidian Dataview, Neo4j, Cypher, vis.js, Fibery
-- **Android:** Tasker
-- **DevOp:** Docker, GitHub Actions, Fly, Google Cloud
+- **DevOp:** Git internal, Docker, GitHub Actions, Google Cloud
 - **IDE:** VS Code
+- **Android:** Tasker
 
 ### Khác
 - **Quản lý kiến thức và dự án:** OneNote, Google Keep (quản trị viên subreddit [r/GoogleKeep](https://www.reddit.com/r/GoogleKeep/)), Obsidian, Notion, Confluence, Trello
@@ -46,7 +45,7 @@ Nhân viên kinh doanh GM Mall: active, 2/2025, 6/2025
 - **Sản xuất video:** Movavi, Audacity, VLC
 - **Productivity:** Anki, ManicTime, RescueTime
 - **Ngôn ngữ:** Tiếng Việt, tiếng Anh (TOELF: 90, GRE: 306), tiếng Trung, tiếng Nhật (sơ cấp)
-- **Thể thao:** StarCraft: Broodwar, cờ vây, võ thuật (Vovinam), trượt ván, thể thao mạo hiểm
+- **Thể thao:** StarCraft: Broodwar, cờ vây, cờ vua, võ thuật (Vovinam)
 
 ## Dự án, sản phẩm
 | Năm  | Loại                | Sản phẩm                                                                                                                                                                                                                                                                                                                                                                                                                                   |
