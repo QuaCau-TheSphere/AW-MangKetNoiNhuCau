@@ -2,7 +2,7 @@
 share: true
 created: 2026-06-26T11:47
 description: Kế hoạch trong tương lai
-updated: 2026-12-08T15:25
+updated: 2026-12-21T11:55
 ---
 Mỗi một mảng hoạt động sẽ có 3 loại công việc chính: tìm hiểu, viết bài, xây dựng. Cái nào nếu có sự ảnh hưởng từ môi trường (có người đặt vấn đề, thuật toán mạng xã hội gợi ý, bản thân Nhật nghĩ ra ý nào đó) làm Nhật không thể dừng làm nó trong vòng 1 tháng thì sẽ được chuyển lên [Công việc đang làm](./C%C3%B4ng%20vi%E1%BB%87c%20%C4%91ang%20l%C3%A0m.md) cho tới khi không làm tiếp nó trong vòng 1 tháng.
 
@@ -73,6 +73,7 @@ Tìm hiểu:
 - Tuyên truyền, ý thức hệ
 - Luật gia nói gì về đạo gia?
 - Các cuộc xung đột cụ thể: lịch sử chiến tranh, tình hình xã hội, chính tri
+- https://iai.tv/articles/morality-doesnt-stop-war-and-violence-it-causes-them-auid-3690
 
 Viết:
 - Kiên nhẫn cùng nhau. Vào địa ngục cùng nhau
