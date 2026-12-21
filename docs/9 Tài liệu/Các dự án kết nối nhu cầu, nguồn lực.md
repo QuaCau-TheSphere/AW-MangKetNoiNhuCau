@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-01-09T11:58
-updated: 2026-12-06T14:29
+updated: 2026-12-21T20:55
 aliases:
   - Sự khác biệt giữa mạng kết nối nhu cầu - nguồn lực và các ý tưởng tương tự
 description: Sự khác biệt giữa mạng kết nối nhu cầu - nguồn lực và các ý tưởng tương tự
@@ -14,6 +14,7 @@ description: Sự khác biệt giữa mạng kết nối nhu cầu - nguồn l�
 > Chỉ khi nào nhu cầu của các bên liên quan hiện ra ngay trong kho dữ liệu của nhóm mà không cần phải hỏi họ hay thậm chí là nhập liệu, thì lúc đó chúng ta mới có thể bắt đầu nói về một hệ sinh thái mà những thành viên mới – vốn rất thiếu nhân lực – vẫn có thể hưởng lợi.
 
 Đã có hằng hà sa số các nỗ lực kết nối
+![Mạng lưới demo.png](../attachments/M%E1%BA%A1ng%20l%C6%B0%E1%BB%9Bi%20demo.png)
 
 Kho tài nguyên
 Nhấn mạnh đến vấn đề liên thông dữ liệu và đem 
@@ -50,7 +51,7 @@ LIN
 [Armillaria Acquires NeedsList in a Strategic Move to Enhance Crisis Resilience](https://armillaria.substack.com/p/armillaria-acquires-needslist-in)
 [Armillaria \| Home of the Innovation Exchange & NeedsList](https://armillaria.io/)
 <iframe width="560" height="315" src="https://www.youtube.com/embed/watch?v=b3MQpgcwGRs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
+[Cổng thông tin](C%E1%BB%95ng%20th%C3%B4ng%20tin.md)
 Dựa trên thảo luận cá nhân, không phải từ xử lý dữ liệu
 Không chuẩn bị cho sự thay đổi nhu cầu một cách hàng loạt và tự động hóa
 
