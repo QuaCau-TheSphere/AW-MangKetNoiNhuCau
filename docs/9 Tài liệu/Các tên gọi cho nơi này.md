@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-01-10T11:08
-updated: 2026-09-03T15:23
+updated: 2026-12-21T20:39
 ---
 Mạng kết nối nhu cầu là một nơi **làm cho chúng ta thấy nhau rõ hơn**. Các cá nhân, tổ chức sẽ liệt kê các nhu cầu của mình. Đó là cách để mình hiểu mình muốn gì, làm rõ các giả định, lên chiến lược, cũng như lên kế hoạch. Những sản phẩm họ tạo ra sẽ trở thành [now page](https://nownownow.com/) của họ.
 
@@ -32,7 +32,8 @@ Mọi hoạt động của con người, xét cho cùng, đều là để sử d
 | Vay tiền                   | Quỹ tín dụng                                                         |
 | Công việc                  | Trung tâm môi giới việc làm                                          |
 | Hiểu về con người, tổ chức | Danh bạ                                                              |
-| Xây dựng dự án             | Vườn ươm                                                                     |
+| Xây dựng dự án             | Vườn ươm                                                             |
+|                            | Cổng thông tin doanh nghiệp, sàn thương mại điện tử                  |
 
 [Wishare](https://wishare.com)
 Trang giới thiệu nhà cửa toàn sale gọi
@@ -43,8 +44,6 @@ Dịch vụ được thêm vào là để tạo động lực cho cá nhân chuy
 
 ## Về mặt kỹ thuật
 Vault, Aggregator
-
-
 
 prof ko tận dụng hết các insight . Tìm nơi expand các sự nghiệp của mình. Xác định được cái industry và đặt tâm. Người xây dựng mastery. Ghi chú rất là nhiều, có nhiều ý tưởng. 
 
