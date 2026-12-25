@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-09-12T23:26
-updated: 2026-12-21T20:49
+updated: 2026-12-23T15:24
 title: Các nhóm, cộng đồng, mạng lưới có thể làm gì để việc kết nối được tốt hơn?
 blog: done
 ---
@@ -48,3 +48,5 @@ Tránh việc hết tài trợ thì hết dự án.
 Các nhu cầu và nguồn lực trong cộng đồng chưa được thấy rõ, khiến cho việc kết nối, làm chung với nhau vẫn chủ yếu loanh quanh ở các dự án mà nhóm sáng lập tạo ra, chứ không phải giữa những người có những ưu tiên khác nhưng vẫn quan tâm đến hoạt động này. Hoạt động cuối buổi tuy 
 
 Các liên kết lỏng, ít tiếp xúc
+
+Vì sẽ rất khó có người muốn làm đúng những gì mình đang muốn làm, nên việc này sẽ giúp

@@ -11,6 +11,7 @@ Tìm hiểu:
 - Patchwork
 - Giao thức AT và hệ sinh thái của nó
 - Collective action, agent-based modeling
+- Lý do nhiều người không tham gia mạng kết nối
 
 Viết:
 - [Các tên gọi cho nơi này](../../../../9%20T%C3%A0i%20li%E1%BB%87u/C%C3%A1c%20t%C3%AAn%20g%E1%BB%8Di%20cho%20n%C6%A1i%20n%C3%A0y.md)
