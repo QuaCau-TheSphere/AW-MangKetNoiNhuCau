@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-09-14T12:21
-updated: 2026-12-09T18:13
+updated: 2026-12-24T21:14
 ---
 Việc nuôi sống Nhật không khó. Nhật chỉ cần được ăn đủ, có một nơi ở yên tĩnh và đủ điện, nước, internet để làm việc, và đã có những thứ đó. Những chi phí khác thì vẫn đang dựa vào mẹ. Đồng ý rằng việc đó có không ít nhược điểm, nhưng Nhật cho rằng trong lúc còn có thể không phải quá lo những thứ ngắn hạn thì nên tập trung vào những thứ dài hạn, để đến khi không còn phụ thuộc được thì cái dài hạn đã chạy được để mình không cần phải lo tới cái ngắn làm gì. Có thể hiểu là để tập trung xây dựng thu nhập thụ động cũng được. Việc không phải đi kiếm tiền là một lợi thế, không nên phí phạm lợi thế đó.
 
@@ -13,7 +13,12 @@ Có nhiều người cho rằng muốn làm cái gì bền vững thì phải t�
 Bị nghe càm ràm, không được chủ động
 
 ### Cứ làm không cho người khác vậy mãi à?
-Chắc vậy.
+Thì cho tới khi nào cần tiền thì sẽ đi kiếm.
+
+### Họ lấy ý tưởng của mình miễn phí rồi đem bán cho người khác dưới cái tên của họ rồi không để lại gì cho mình thì sao?
+Về mặt luật pháp thì có thể phát hành dưới giấy phép không kinh doanh. Tất nhiên là người ta không tuân thủ thì mình cũng khó mà làm gì được. Hơn nữa đó chỉ là bản quyền, chứ còn ý tưởng thì vốn không được bảo hộ.
+
+Nếu chỉ chấp nhận thì cũng không muốn để cho hành vi vậy. Nhưng bản thân mình cũng làm vậy thôi. Cơ bản là tin rằng họ cũng giống mình khi làm điều đó.
 
 
 ### Khi nào thì sẽ muốn đi kiếm tiền?
